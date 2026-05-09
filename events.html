@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+
+
+    <head> 
+        <meta charset="utf-8">
+        <title>دليل فعاليات الجامعة الافتراضية | الفعاليات</title> 
+        <meta name="description" content="منصة متكاملة لاستعراض الفعاليات والأنشطة الجامعية، تهدف لتسهيل وصول الطلاب للخدمات والنشاطات الأكاديمية والترفيهية بطريقة منظمة وحديثة.">
+        <meta name="keywords" content="الجامعة الافتراضية , فعاليات"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+
+
+
+    <body>
+        <!--بداية الهيدر-->
+        <header>
+            <div id="logo-section">
+                <img src="imgs/logo.png" alt="لوغو الدليل" width="100">
+                <h1>دليل فعاليات الجامعة الافتراضية</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="events.html">الفعاليات</a></li>
+                    <li><a href="about.html">عن الدليل</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <button id="dark-mode-btn" title="الوضع الليلي">🌙</button>
+            </nav>
+        </header>
+        <!--نهاية الهيدر-->
+
+        <br>
+        
+        <main>
+            <h1>تصفح كل الفعاليات</h1>
+        
+                <!-- شريط أدوات البحث والفلترة -->
+            <section id="search-bar">
+                <form id="filter-form">
+                    <label>التصنيف:</label>
+                    <select id="filter-category">
+                        <option value="all">الكل</option>
+                        <option value="culture">ثقافة</option>
+                        <option value="sports">رياضة</option>
+                        <option value="volunteer">تطوعي</option>
+                        <option value="music">موسيقى</option>
+                        <option value="family">عائلي</option>
+                        <option value="educational">تعليمي</option>
+                    </select>
+
+                    <label>التاريخ:</label>
+                    <input type="date" id="filter-date">
+
+                    <label>الموقع:</label>
+                    <input type="text" id="filter-location" placeholder="دمشق، أونلاين...">
+                    
+                    <button type="submit">تصفية النتائج</button>
+                </form>
+            </section>
+
+            
+        
+            <!-- قائمة الفعاليات  -->
+        <section id="events-grid">
+            <h2>قائمة الفعاليات القادمة</h2>
+            <p id="no-results-msg" style="color:red; display:none; padding:10px; font-weight:bold;">⚠️ لا توجد فعاليات تطابق معايير البحث.</p>
+
+            <!-- 1. ملتقى التكنولوجيا -->
+            <article class="event-col" data-category="culture" data-date="2026-04-27" data-location="دمشق">
+                <img src="imgs/tech.jpg" alt="ملتقى التكنولوجيا" width="200">
+                <h3>ملتقى التكنولوجيا والابتكار الرقمي</h3>
+                <p><strong>التاريخ:</strong> 27-04-2026</p>
+                <p><strong>المكان:</strong> دمشق – كلية الهندسة المعلوماتية</p>
+                <p><strong>التصنيف:</strong> ثقافة</p>
+                <p>ندوة تفاعلية تجمع خبراء التقنية لمناقشة مستقبل الذكاء الاصطناعي وأثره على التعليم.</p>
+                <a href="event.html#tech-event"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+            
+
+            <!-- 2. بطولة الشطرنج -->
+            <article class="event-col" data-category="sports" data-date="2026-04-17" data-location="أونلاين">
+                <img src="imgs/chess.jpg" alt="بطولة الشطرنج" width="200">
+                <h3>بطولة SVU للشطرنج الإلكتروني</h3>
+                <p><strong>التاريخ:</strong> 17-04-2026</p>
+                <p><strong>المكان:</strong> أونلاين – منصة Zoom</p>
+                <p><strong>التصنيف:</strong> رياضة</p>
+                <p>تحدي الذكاء والتركيز في البطولة السنوية للشطرنج عبر الإنترنت لجميع الطلاب والخريجين.</p>
+                <a href="event.html#chess-event"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+            
+
+            <!-- 3. مبادرة ضوء -->
+            <article class="event-col" data-category="volunteer" data-date="2026-04-14" data-location="أونلاين">
+                <img src="imgs/light.jpg" alt="مبادرة ضوء" width="200">
+                <h3>مبادرة ضوء</h3>
+                <p><strong>التاريخ:</strong> 14-04-2026</p>
+                <p><strong>المكان:</strong> منصة الجامعة (LMS)</p>
+                <p><strong>التصنيف:</strong> تطوعي</p>
+                <p>مبادرة تهدف لتحويل المحتوى العلمي إلى تسجيلات صوتية وكتب برايل لدعم المكفوفين.</p>
+                <a href="event.html#light-initiative"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+            
+
+            <!-- 4. أمسية ألحان -->
+            <article class="event-col" data-category="music" data-date="2026-04-15" data-location="دمشق">
+                <img src="imgs/music.jpg" alt="أمسية ألحان" width="200">
+                <h3>أمسية ألحان</h3>
+                <p><strong>التاريخ:</strong> 15-04-2026</p>
+                <p><strong>المكان:</strong> دمشق – دار الأوبرا</p>
+                <p><strong>التصنيف:</strong> موسيقى</p>
+                <p>حفل موسيقي يحييه الموهوبون من الطلاب، يجمع بين الألحان الشرقية والغربية الحديثة.</p>
+                <a href="event.html#music-event"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+            
+
+            <!-- 5. يوم السينما -->
+            <article class="event-col" data-category="family" data-date="2026-03-26" data-location="دمشق">
+                <img src="imgs/cinema.jpg" alt="يوم السينما" width="200">
+                <h3>يوم السينما العائلي في الهواء الطلق</h3>
+                <p><strong>التاريخ:</strong> 26-03-2026</p>
+                <p><strong>المكان:</strong> دمشق – حديقة السبكي</p>
+                <p><strong>التصنيف:</strong> عائلي</p>
+                <p>أمسية سينمائية ممتعة تجمع الطلاب وعائلاتهم مع نشاطات تفاعلية مخصصة للأطفال.</p>
+                <a href="event.html#cinema-event"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+            
+
+            <!-- 6. معسكر البرمجة -->
+            <article class="event-col" data-category="educational" data-date="2026-02-06" data-location="دمشق">
+                <img src="imgs/programming.jpg" alt="معسكر البرمجة" width="200">
+                <h3>معسكر البرمجة الشامل</h3>
+                <p><strong>التاريخ:</strong> 06-02-2026</p>
+                <p><strong>المكان:</strong> مختبرات الجامعة + أونلاين</p>
+                <p><strong>التصنيف:</strong> تعليمي</p>
+                <p>معسكر البرمجة الشامل لتطوير الويب وتطبيقات الجوال.</p>
+                <a href="event.html#web-bootcamp"><button type="button">تفاصيل الفعالية</button></a>
+            </article>
+        </section>
+        </main>
+
+
+        
+
+        <hr>
+        <!-- بداية الفوتر  -->
+        <footer>
+            <table width="100%" cellpadding="10">
+                <tr>
+                    <!--   معلومات التواصل وروابط السوشيال ميديا -->
+                    <td width="40%" valign="top">
+                        <h3> Contact info</h3>
+                        <p> Phone number: <a href="tel:+963993456789">+963-993-456-789</a></p>
+                        <p> Email: <a href="info@svuonline.org">info@svuonline.org</a></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/dalil_svu">facebook  </a></li>
+                            <li><a href="http://instagram.com/dalil_svu"> instagram </a></li>
+                        </ul>
+                    </td>
+
+                        <!--  روابط سريعة  -->
+                    <td width="30%" valign="top">
+                        <h3> Fast Links</h3>
+                        <ul>
+                            <li><a href="index.html">Main</a></li>
+                            <li><a href="events.html">Events </a></li>
+                            <li><a href="about.html">About </a></li>
+                            <li><a href="contact.html">Contact </a></li>
+                        </ul>
+                    </td>
+
+                    <!--   لوغو  -->
+                    <td width="30%" valign="top" align="center">
+                        <img src="imgs/logo.png" alt="لوغو الدليل" width="80">
+                        <p>دليل فعاليات SVU<br>دليلك الأول لكل نشاطات الجامعة الافتراضية</p>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- سطر حقوق النشر  -->
+            <hr>
+            <div align="center">
+                <p>&copy; 2026 جميع الحقوق محفوظة - فريق تطوير الجامعة الافتراضية السورية</p>
+            </div>
+        </footer>
+        <!-- نهاية الفوتر  -->
+
+    <!-- زر العودة للأعلى (Bonus) -->
+    <button id="scroll-top-btn" style="display:none; position:fixed; bottom:30px; left:30px; width:46px; height:46px; border-radius:50%; background:#0d2b5e; color:white; border:none; font-size:1.3rem; cursor:pointer; z-index:999; box-shadow:0 4px 14px rgba(0,0,0,0.3);">↑</button>
+
+    <!-- Bootstrap JS - مطلوب لبعض المكونات -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- السكريبت الرئيسي -->
+    <script src="main.js"></script>
+    </body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
