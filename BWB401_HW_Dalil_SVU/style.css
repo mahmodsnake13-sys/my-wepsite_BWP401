@@ -1,0 +1,733 @@
+/* ===== Reset & Base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #f0f4f8;
+    color: #2c3e50;
+    line-height: 1.7;
+    direction: rtl;
+}
+
+p { margin-bottom: 10px; }
+ul { padding-right: 20px; }
+strong { color: #37474f; }
+
+a {
+    color: #1a5276;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+a:hover { color: #e8a800; }
+
+hr {
+    border: none;
+    border-top: 2px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* ===== Headings ===== */
+h1 { color: #0d2b5e; font-size: 1.9rem; margin-bottom: 20px; }
+
+h2 {
+    color: #0d2b5e;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e8a800;
+    display: inline-block;
+}
+
+h3 { color: #1a5276; margin-bottom: 10px; }
+h4 { color: #1a5276; margin-bottom: 8px; }
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, #0d2b5e 0%, #1a5276 100%);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#logo-section img {
+    border-radius: 8px;
+    width: 65px;
+}
+
+#logo-section h1 {
+    font-size: 1.3rem;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+nav ul li a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* ===== Main ===== */
+main {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+/* ===== Section Cards (direct children of main) ===== */
+main > section {
+    background: white;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== index.html — Featured & Latest Events ===== */
+#featured-events,
+#latest-events {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+#featured-events table,
+#latest-events table {
+    border-spacing: 15px;
+    width: 100%;
+    border-collapse: separate;
+}
+
+#featured-events td,
+#latest-events td {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    vertical-align: top;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#featured-events td:hover,
+#latest-events td:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
+#featured-events td img {
+    width: 100%;
+    max-width: 260px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+#latest-events td img {
+    width: 100%;
+    max-width: 200px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* ===== index.html — Quick Categories ===== */
+#quick-categories { text-align: center; }
+
+#quick-categories p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 0;
+}
+
+#quick-categories button {
+    background: white;
+    color: #0d2b5e;
+    border: 2px solid #0d2b5e;
+}
+
+#quick-categories button:hover {
+    background: #0d2b5e;
+    color: white;
+}
+
+/* ===== index.html — Team Section ===== */
+#team ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 0;
+}
+
+#team li {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px 20px;
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s;
+    min-width: 180px;
+}
+
+#team li:hover {
+    transform: translateY(-4px);
+    border-color: #1a5276;
+}
+
+/* ===== Buttons (global) ===== */
+button {
+    background: #0d2b5e;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-family: inherit;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+    background: #e8a800;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(232, 168, 0, 0.4);
+}
+
+button[type="reset"] { background: #718096; }
+button[type="reset"]:hover { background: #4a5568; }
+
+/* ===== events.html — Search Bar ===== */
+#search-bar form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-end;
+}
+
+#search-bar label {
+    font-weight: 600;
+    color: #0d2b5e;
+    font-size: 0.9rem;
+}
+
+#search-bar select,
+#search-bar input[type="date"],
+#search-bar input[type="text"] {
+    padding: 9px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    background: #f8fafc;
+    transition: border-color 0.3s;
+}
+
+#search-bar select:focus,
+#search-bar input:focus {
+    outline: none;
+    border-color: #1a5276;
+    box-shadow: 0 0 0 3px rgba(26, 82, 118, 0.1);
+}
+
+/* ===== events.html — Events Grid ===== */
+#events-grid {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 22px;
+}
+
+#events-grid > h2 {
+    grid-column: 1 / -1;
+}
+
+.event-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
+.event-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.event-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.event-card p { font-size: 0.88rem; color: #607d8b; margin-bottom: 5px; }
+
+/* ===== event.html — Event Details ===== */
+.event-details {
+    background: white;
+    border-radius: 14px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #e8a800;
+}
+
+.event-details > h1 {
+    color: #0d2b5e;
+    font-size: 1.7rem;
+    margin-bottom: 8px;
+    border-right: 5px solid #e8a800;
+    padding-right: 14px;
+}
+
+.event-details > section {
+    background: transparent;
+    box-shadow: none;
+    padding: 16px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.event-details > section:last-of-type {
+    border-bottom: none;
+}
+
+.event-details > section ul {
+    padding-right: 20px;
+}
+
+.event-details > section ul li {
+    margin-bottom: 7px;
+    color: #546e7a;
+}
+
+.event-details section img {
+    border-radius: 8px;
+    margin: 5px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.event-details section img:hover {
+    transform: scale(1.06);
+}
+
+.event-details > div {
+    margin: 20px 0;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.event-details section h4 + ul {
+    list-style: disc;
+    padding-right: 20px;
+}
+
+.event-details section h4 + ul li a { color: #1a5276; }
+.event-details section h4 + ul li a:hover { color: #e8a800; }
+
+/* ===== about.html — Vision & Mission ===== */
+#vision-mission p {
+    font-size: 1rem;
+    color: #455a64;
+    line-height: 1.8;
+}
+
+/* ===== about.html — Team Roles ===== */
+#team-roles ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 0;
+}
+
+#team-roles li {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    min-width: 160px;
+}
+
+#team-roles li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-color: #1a5276;
+}
+
+#team-roles li img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #1a5276;
+}
+
+/* ===== about.html — Policies ===== */
+#policies h3 { margin-top: 20px; color: #0d2b5e; }
+
+#policies ul {
+    padding-right: 22px;
+    margin-top: 6px;
+}
+
+#policies ul li {
+    margin-bottom: 8px;
+    color: #546e7a;
+    font-size: 0.95rem;
+}
+
+/* ===== contact.html — Contact Form ===== */
+#contact-form fieldset {
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+#contact-form legend {
+    font-weight: 700;
+    color: #0d2b5e;
+    font-size: 1.1rem;
+    padding: 0 12px;
+}
+
+#contact-form label {
+    font-weight: 600;
+    color: #37474f;
+    font-size: 0.95rem;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #f8fafc;
+    margin-top: 6px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    direction: rtl;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #1a5276;
+    box-shadow: 0 0 0 3px rgba(26, 82, 118, 0.1);
+    background: white;
+}
+
+#contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#contact-form button {
+    margin-top: 15px;
+    margin-left: 8px;
+}
+
+/* ===== contact.html — Contact Details ===== */
+#contact-details ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+#contact-details ul li { margin-bottom: 8px; }
+
+#contact-details a { color: #1a5276; }
+#contact-details a:hover {
+    color: #e8a800;
+    text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: linear-gradient(135deg, #0d2b5e, #1a5276);
+    color: #b0c4de;
+    padding: 35px 40px 20px;
+    margin-top: 50px;
+}
+
+footer table {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+footer td { padding: 10px 15px; vertical-align: top; }
+
+footer h3 {
+    color: #e8a800;
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+}
+
+footer p {
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+    color: #b0c4de;
+}
+
+footer a { color: #b0c4de; }
+footer a:hover { color: #e8a800; }
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li { margin-bottom: 7px; }
+
+footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 15px 0;
+}
+
+footer div[align="center"] p {
+    color: #8099b8;
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+
+/* ============================================================
+   إضافات جديدة - Dark Mode + عناصر JS
+   ============================================================ */
+
+/* زر Dark Mode - داخل الهيدر */
+#dark-mode-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    margin-right: 8px;
+    transition: background 0.3s;
+}
+#dark-mode-btn:hover {
+    background: rgba(255,255,255,0.2);
+    transform: none;
+    box-shadow: none;
+}
+
+/* زر Scroll-to-top */
+#scroll-top-btn:hover {
+    background: #e8a800 !important;
+    transform: translateY(-3px);
+}
+
+/* event-col = نفس تنسيق event-card (استخدمناه في events.html) */
+.event-col {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+.event-col:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.14);
+}
+.event-col img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+.event-col h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.event-col p  { font-size: 0.88rem; color: #607d8b; margin-bottom: 5px; }
+
+/* ===== Dark Mode ===== */
+/* يُفعَّل بإضافة class="dark-mode" على <html> عبر JS */
+
+.dark-mode body {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode header {
+    background: linear-gradient(135deg, #0a1929, #0d2b5e);
+}
+
+.dark-mode footer {
+    background: linear-gradient(135deg, #0a1929, #0d2b5e);
+}
+
+.dark-mode main > section {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode .event-card,
+.dark-mode .event-col {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode .event-details {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode #featured-events td,
+.dark-mode #latest-events td {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode #team li,
+.dark-mode #team-roles li {
+    background: #2a2a2a;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+.dark-mode #contact-form fieldset {
+    background: #1e1e1e;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+.dark-mode #search-bar { background: #1e1e1e; }
+.dark-mode #contact-details { background: #1e1e1e; color: #e0e0e0; }
+.dark-mode #vision-mission { background: #1e1e1e; color: #e0e0e0; }
+.dark-mode #policies { background: #1e1e1e; color: #e0e0e0; }
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4 { color: #90caf9; }
+
+.dark-mode a       { color: #90caf9; }
+.dark-mode a:hover { color: #e8a800; }
+
+.dark-mode p,
+.dark-mode li,
+.dark-mode span,
+.dark-mode label { color: #b0bec5; }
+
+.dark-mode #search-bar select,
+.dark-mode #search-bar input[type="date"],
+.dark-mode #search-bar input[type="text"],
+.dark-mode #contact-form input[type="text"],
+.dark-mode #contact-form input[type="email"],
+.dark-mode #contact-form textarea {
+    background: #2a2a2a;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+.dark-mode hr { border-color: #333; }
+.dark-mode .event-card p,
+.dark-mode .event-col p { color: #9e9e9e; }
+
+
+/* ============================================================
+   Image Modal Lightbox — تكبير الصور عند النقر عليها
+   ============================================================ */
+
+/* الخلفية السوداء الشفافة التي تغطي الشاشة كاملة */
+.custom-image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+/* الصورة المكبّرة داخل النافذة */
+.custom-modal-content {
+    display: block;
+    margin: 3% auto;
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* زر الإغلاق X */
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-modal-btn:hover {
+    color: #e8a800;
+    background: transparent;
+    transform: none;
+    box-shadow: none;
+}
